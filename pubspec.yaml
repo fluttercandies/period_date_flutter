@@ -1,7 +1,7 @@
 name: period_date_flutter
-description: "A new Flutter package project."
+description: "Select the period of dates in flutter, weeks/months/years."
 version: 0.0.1
-homepage:
+homepage: https://github.com/fluttercandies/period_date_flutter
 
 environment:
   sdk: ^3.7.2
